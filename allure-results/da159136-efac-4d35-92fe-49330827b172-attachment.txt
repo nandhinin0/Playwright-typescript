@@ -1,0 +1,9 @@
+nandhinimanickamm2@gmail.com Larmika@123
+[ 'ADIDAS ORIGINAL', 'ZARA COAT 3', 'iphone 13 pro' ]
+Promise { <pending> }
+locator('h3:has-text(\'ADIDAS ORIGINAL\')')
+true
+3
+ British Indian Ocean Territory
+ India
+Array  | 6b167b3bf1e24e33a3e77d6f | 

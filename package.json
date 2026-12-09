@@ -1,0 +1,26 @@
+{
+  "name": "visual_studio_code_file",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "scripts": {
+
+    "Regression":"npx playwright test",
+    "Webtest":"npx playwright test --grep @Web",
+    "UITest":"npx playwright test --ui",
+   "safaritest":"npx playwright test tests/ClientAppPOfixtures.spec.js --config playwright.config1.js --project=safari"
+    
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.5",
+    "allure-playwright": "^3.16.0"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

@@ -1,0 +1,5 @@
+nandhinimanickamm2@gmail.com Larmika@123
+[ 'ADIDAS ORIGINAL', 'ZARA COAT 3', 'iphone 13 pro' ]
+Promise { <pending> }
+locator('h3:has-text(\'ZARA COAT 3\')')
+false

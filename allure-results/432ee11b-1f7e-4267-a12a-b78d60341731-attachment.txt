@@ -1,0 +1,7 @@
+3
+Promise { <pending> }
+true
+3
+ British Indian Ocean Territory
+ India
+6b167b2af1e24e33a3e77cb6
