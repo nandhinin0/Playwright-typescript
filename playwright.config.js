@@ -31,7 +31,7 @@ const config =({
         headless: false,
         args: ["--start-maximized"],
         screenshot :'on',
-        trace:'off',
+        trace:'on',
   },
   
 });
