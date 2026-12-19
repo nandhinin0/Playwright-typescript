@@ -16,7 +16,8 @@ import { trace } from 'node:console';
 const config =({
 
   testDir: './tests',
-  retries:1,
+  testMatch: '**/*.spec.js',
+ // retries:1,
   // customized time out
   timeout : 100*1000,
   //orelse uing except tfor timeout

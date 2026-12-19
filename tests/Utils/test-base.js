@@ -1,5 +1,5 @@
 const {test}=require("@playwright/test")
-exports.customtest=test.extend({
+export const customtest=test.extend({
     testdatafororders:{
         username: "nandhinimanickamm2@gmail.com",
         password: "Larmika@123",
