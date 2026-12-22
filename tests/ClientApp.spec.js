@@ -18,7 +18,7 @@ test("@Web Client handle app",async({browser})=>
       //console.log(productname)
       const count=await productdetails.count();
       console.log(count)
-      //add to cart
+      //add to cart checking for product name and clicking add to cart
 
       for(let i=0;i<count;i++)
       {
